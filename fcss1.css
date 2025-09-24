@@ -1,0 +1,26 @@
+body {
+    background-color: gray;
+}
+*{
+    color: white;
+}
+
+li {
+    color : white;
+}
+
+#special {
+    color : yellow;
+}
+
+.gray{
+    background : skyblue;
+}
+
+.blue{
+    color : blue;
+}
+
+.green{
+    color : green;
+}
